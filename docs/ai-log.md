@@ -2,6 +2,12 @@
 
 Every time you give an AI tool a significant prompt, add an entry. Three lines each.
 "Nothing was wrong" is allowed, but it is rarely true. Your instructor will read this.
+## Build 1
+
+### Prompt 1: Setting up the project
+- **What I asked:** How to get the repo running and what to read first.
+- **What came back:** Setup steps and a summary of the repo structure.
+- **What was wrong (or "nothing"):** (write what you actually found, e.g. the summary was a guess because the PDF text was incomplete, and I had to check it against the real code)
 
 ## Build 2
 
